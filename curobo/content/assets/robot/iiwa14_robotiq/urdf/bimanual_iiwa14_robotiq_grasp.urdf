@@ -233,13 +233,6 @@
       </geometry>
     </collision>
   </link>
-  <joint name="right_lbr_joint_ee" type="fixed">
-    <parent link="right_lbr_link_7" />
-    <child link="right_lbr_link_ee" />
-    <origin rpy="0 0 0" xyz="0 0 0.035" />
-  </joint>
-  <link name="right_lbr_link_ee">
-        </link>
   <link name="right_robotiq_to_lbr_mount">
     <inertial>
       <origin rpy="0 0 0" xyz="0 0 0" />
@@ -756,13 +749,6 @@
       </geometry>
     </collision>
   </link>
-  <joint name="left_lbr_joint_ee" type="fixed">
-    <parent link="left_lbr_link_7" />
-    <child link="left_lbr_link_ee" />
-    <origin rpy="0 0 0" xyz="0 0 0.035" />
-  </joint>
-  <link name="left_lbr_link_ee">
-        </link>
   <link name="left_robotiq_to_lbr_mount">
     <inertial>
       <origin rpy="0 0 0" xyz="0 0 0" />

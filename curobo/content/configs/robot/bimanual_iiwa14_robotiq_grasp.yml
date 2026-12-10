@@ -8173,11 +8173,8 @@ kinematics:
     - left_lbr_link_7
     left_lbr_link_7:
     - left_lbr_link_6
-    - left_lbr_link_ee
     - left_robotiq_to_lbr_mount
     - left_robotiq_140_base_link
-    left_lbr_link_ee:
-    - left_lbr_link_7
     left_left_inner_finger:
     - left_left_outer_finger
     - left_left_inner_finger_pad
@@ -8256,11 +8253,8 @@ kinematics:
     - right_lbr_link_7
     right_lbr_link_7:
     - right_lbr_link_6
-    - right_lbr_link_ee
     - right_robotiq_to_lbr_mount
     - right_robotiq_140_base_link
-    right_lbr_link_ee:
-    - right_lbr_link_7
     right_left_inner_finger:
     - right_left_outer_finger
     - right_left_inner_finger_pad
