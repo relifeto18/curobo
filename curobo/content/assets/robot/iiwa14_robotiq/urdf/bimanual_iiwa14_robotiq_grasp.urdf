@@ -1,9 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
 <robot name="bimanual_iiwa14_robotiq">
-  <link name="world" />
+  <!-- Shared support body for a single bimanual articulation.
+       Import with Base Type = Fixed so this body is anchored to the simulation world.
+       The 1 kg mass and diagonal inertia below are proxy properties for the
+       invisible, fixed support, not measurements of the real mounting structure.
+       No support visual or collider is added. Both original arm mount poses
+       and all original arm parameters are preserved relative to this base. -->
+  <link name="bimanual_base">
+    <inertial>
+      <origin xyz="0 0 0.59" rpy="0 0 0" />
+      <mass value="1.0" />
+      <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01" />
+    </inertial>
+  </link>
   <joint name="right_lbr_world_joint" type="fixed">
-    <origin xyz="0 -0.45625 0.59" rpy="0 0 3.14" />
-    <parent link="world" />
+    <origin xyz="0 -0.45625 0" rpy="0 0 3.14" />
+    <parent link="bimanual_base" />
     <child link="right_lbr_link_0" />
   </joint>
   <link name="right_lbr_link_0">
@@ -525,8 +537,8 @@
   <!-- ########################################################################################## -->
   <!-- ########################################################################################## -->
   <joint name="left_lbr_world_joint" type="fixed">
-    <origin xyz="0 0.45625 0.59" rpy="0 0 0" />
-    <parent link="world" />
+    <origin xyz="0 0.45625 0" rpy="0 0 0" />
+    <parent link="bimanual_base" />
     <child link="left_lbr_link_0" />
   </joint>
   <link name="left_lbr_link_0">
